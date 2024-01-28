@@ -1,5 +1,3 @@
-Welcome to the eacchackathon_api wiki!
-
 Future product ideas:
 * Integrate Substack
 * Refactor to OpenAI Text-to-Speech
